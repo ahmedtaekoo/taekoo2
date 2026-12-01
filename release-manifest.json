@@ -1,0 +1,481 @@
+{
+  "name": "AK Web",
+  "release": "2026-12-01",
+  "built_at": "2026-12-01T04:01:27.935Z",
+  "node_required": "24+",
+  "source_bundled": true,
+  "owner_tools_included": false,
+  "existing_company_data_included": false,
+  "activation": "standard server-bound license",
+  "setup": "interactive company name and admin password; does not overwrite existing database",
+  "empty_business_tables_verified": true,
+  "seed_counts": {
+    "users": 1,
+    "products": 0,
+    "documents": 0,
+    "lines": 0,
+    "entries": 0,
+    "employee_product_discounts": 0,
+    "price_lists": 0,
+    "price_list_items": 0,
+    "pricing_requests": 0,
+    "customer_price_lists": 0,
+    "chart_accounts": 158,
+    "branches": 1,
+    "warehouses": 1,
+    "user_warehouse_scopes": 0,
+    "warehouse_stock": 0,
+    "stock_transfers": 0,
+    "stock_transfer_lines": 0,
+    "custom_roles": 0,
+    "employee_profiles": 0,
+    "admin_audit_events": 0,
+    "security_events": 0,
+    "login_rate_limits": 0,
+    "accounting_period_closures": 0,
+    "opening_reconciliation_drafts": 0,
+    "opening_reconciliation_lines": 0,
+    "invoice_requests": 0,
+    "sales_invoice_requests": 0,
+    "payments": 0,
+    "document_initial_payments": 0,
+    "sales_returns": 0,
+    "sales_return_lines": 0,
+    "sales_return_requests": 0,
+    "purchase_returns": 0,
+    "purchase_return_lines": 0,
+    "purchase_return_requests": 0,
+    "purchase_orders": 0,
+    "purchase_order_lines": 0,
+    "purchase_order_actions": 0,
+    "opening_journals": 0,
+    "opening_party_balances": 0,
+    "parties": 0,
+    "expenses": 0,
+    "custody_advances": 0,
+    "custody_settlements": 0,
+    "finance_accounts": 2,
+    "foreign_treasury_accounts": 0,
+    "foreign_treasury_events": 0,
+    "foreign_treasury_movements": 0,
+    "transfers": 0,
+    "bank_reconciliations": 0,
+    "bank_reconciliation_lines": 0,
+    "stock_adjustments": 0,
+    "product_units": 0,
+    "shop_settings": 1,
+    "chart_tree_settings": 1,
+    "fixed_assets": 0,
+    "fixed_asset_batches": 0,
+    "fixed_asset_batch_lines": 0,
+    "egypt_tax_configuration": 0,
+    "egypt_tax_worksheets": 0,
+    "analytic_centers": 0,
+    "analytic_allocations": 0,
+    "user_finance_policies": 0,
+    "user_finance_scopes": 0,
+    "cash_shifts": 0,
+    "adjustment_journals": 0,
+    "adjustment_journal_lines": 0,
+    "adjustment_postings": 0,
+    "journal_annotations": 0,
+    "journal_annotation_events": 0,
+    "general_journals": 0,
+    "general_journal_lines": 0,
+    "general_postings": 0,
+    "finance_contracts": 0,
+    "prepaid_batches": 0,
+    "prepaid_batch_lines": 0,
+    "finance_events": 0,
+    "cheque_settings": 1,
+    "cheques": 0,
+    "cheque_sources": 0,
+    "cheque_actions": 0,
+    "party_settlements": 0,
+    "party_opening_payments": 0,
+    "sales_orders": 0,
+    "sales_order_lines": 0,
+    "manufacturing_recipes": 0,
+    "manufacturing_recipe_lines": 0,
+    "manufacturing_orders": 0,
+    "manufacturing_materials": 0,
+    "manufacturing_events": 0,
+    "manufacturing_event_lines": 0,
+    "manufacturing_requests": 0,
+    "data_import_previews": 0,
+    "data_import_batches": 0,
+    "account_routing_revisions": 0,
+    "account_routing_state": 1,
+    "account_routing_context": 1,
+    "account_routing_rules": 0,
+    "account_routing_assignments": 0,
+    "product_categories": 0,
+    "backup_schedule": 1,
+    "purchase_attachments": 0,
+    "procurement_requests": 0,
+    "procurement_quotes": 0,
+    "procurement_orders": 0,
+    "procurement_receipts": 0,
+    "procurement_receipt_lines": 0,
+    "procurement_invoices": 0,
+    "purchase_cost_adjustments": 0,
+    "purchase_costs": 0,
+    "purchase_processes": 0,
+    "purchase_process_documents": 0,
+    "purchase_process_events": 0,
+    "purchase_process_charges": 0,
+    "purchase_process_allocations": 0,
+    "purchase_process_advances": 0,
+    "purchase_process_advance_uses": 0,
+    "purchase_process_reviews": 0,
+    "purchase_process_reversals": 0,
+    "purchase_foreign_return_requests": 0,
+    "purchase_foreign_returns": 0,
+    "purchase_receipt_costs": 0,
+    "purchase_receipt_cost_uses": 0,
+    "stock_cost_settings": 1,
+    "stock_cost_layers": 0,
+    "stock_cost_changes": 0,
+    "fiscal_years": 0,
+    "operation_notifications": 0,
+    "notification_reads": 0
+  },
+  "files": [
+    {
+      "path": "backup-database.mjs",
+      "sha256": "3861989d2eba77af5aef2ea7a6a6a5a2eca6f507eed96b62f5dd1dbfaecb7887"
+    },
+    {
+      "path": "deploy/ak-erp-backup.service",
+      "sha256": "84829c87c90c5b41b3362216cd1920d17839a96557657946c5ef6fdd5d6ba521"
+    },
+    {
+      "path": "deploy/ak-erp-backup.timer",
+      "sha256": "950a7269b1d7823623fb144f9d125a86e787ad5e7dd4c780f6343e6f6a2f2a37"
+    },
+    {
+      "path": "deploy/ak-erp.service",
+      "sha256": "75b163ed00f5fc8282f03d03c9a8481f77cc8a8c980b6003a5976297d11122ae"
+    },
+    {
+      "path": "deploy/Caddyfile.example",
+      "sha256": "6c12c16dfd3d89f016ebaed2ed86e720bf42a2d8e933a8112724260e776ae446"
+    },
+    {
+      "path": "deploy/erp.env.example",
+      "sha256": "3a5bd22de03a09b9251c3c0c34dacf943d2bdb3b6a9a26c323120d41c6e6e6c0"
+    },
+    {
+      "path": "deploy/README-AR.md",
+      "sha256": "8a1df88209c48d3a96c60318a2b9136d99f33ed3c36d0160e26d567f1b0aa862"
+    },
+    {
+      "path": "license-public.pem",
+      "sha256": "4d1560a9ea425814da0e0b6d04b9deda4bc518f5d0b2b1f861dcb5700343b1ba"
+    },
+    {
+      "path": "package.json",
+      "sha256": "32a99a01870adb0683167f1b57f84c1f0f4b030dd6fbb4ffb85050afb3f2c675"
+    },
+    {
+      "path": "public/account-routing-ui.mjs",
+      "sha256": "37d23f3b2392eb5926d899ab19d13d65a47fa16de2057cfa77862ae9c7212443"
+    },
+    {
+      "path": "public/activation.html",
+      "sha256": "8c2f57ec53622610d2b4f4e6b9846b550529c4f5f818c03ff2c7249661b4999f"
+    },
+    {
+      "path": "public/activation.mjs",
+      "sha256": "8527d99965579a10662192e62fa428771359253c3474c355af3e365251d031c0"
+    },
+    {
+      "path": "public/activity-details.mjs",
+      "sha256": "05f2ec16fb6d483f55a37ce96cb14cf173b1628b36a515e4bee7049204d35b5d"
+    },
+    {
+      "path": "public/activity-log.mjs",
+      "sha256": "4e899f8fa2431e83cf65b5ce55207d3b486d927024592ffabd05aaccb60165a5"
+    },
+    {
+      "path": "public/app.js",
+      "sha256": "9af5db3c116f51de4eaf065e724c39a6e88c034030d692ed021a1612210413ae"
+    },
+    {
+      "path": "public/backup-schedule-ui.mjs",
+      "sha256": "2e5dc1bd64b152bccaabbfd903f7185be2bfb2560a9eafcdc7a97433728a9d90"
+    },
+    {
+      "path": "public/bank-csv-mapping.mjs",
+      "sha256": "d473bd1aecf5b4f223ceeaff8674e6b145f9c550a80dfcbd657e20f7e14a0628"
+    },
+    {
+      "path": "public/bank-reconciliation.mjs",
+      "sha256": "bc6e9c0a5b3d0b1b825c4ed78a57d9ff1b71b2367b7ac867c056b9d9b884d528"
+    },
+    {
+      "path": "public/bank-statement-csv.mjs",
+      "sha256": "2fff485e9259333f59488507f67887531f08dd60686f944d29daf8bfaa32060e"
+    },
+    {
+      "path": "public/cash-flow-ui.mjs",
+      "sha256": "eb15a7520d25e2af306b80f47d31d5eceb94f7c18e45f0ec47f03c0022318774"
+    },
+    {
+      "path": "public/cashier-demo.mjs",
+      "sha256": "fe737f53ea01772f2785b7c367c71e32128609158257d128fac33cd9ec412472"
+    },
+    {
+      "path": "public/chart-tree-ui.mjs",
+      "sha256": "14f7db63f2bcfb27bd124a56c8635bfb93b669918e4f36f68a06ce54ffdb2fdc"
+    },
+    {
+      "path": "public/cheques-ui.mjs",
+      "sha256": "66503bee5bb4d58b2aa8a29a7892c410c82141a71ccff3163c45d33ea9e27052"
+    },
+    {
+      "path": "public/dashboard.mjs",
+      "sha256": "bd1827da5bdaf581fcd659501bc32e865d3241c84edd43e429df74063eb8ccdb"
+    },
+    {
+      "path": "public/data-exchange-ui.mjs",
+      "sha256": "b345b6f7c089975a64d5f2a5c168d1e49a0a1088609eaa57a133bd592d27e5a7"
+    },
+    {
+      "path": "public/discount.mjs",
+      "sha256": "3062f30884db645a376e70e0566b78440b4e374cb00ef591b9f8cd97c4584aa0"
+    },
+    {
+      "path": "public/egypt-tax-catalog.mjs",
+      "sha256": "388158c9591ee24500c83e2f7031eef1b38b337a4147c653a0ab824fe35fbb1f"
+    },
+    {
+      "path": "public/egypt-tax-ui.mjs",
+      "sha256": "4a6d496593f670eab13d8133431d6a0685500e513f159c6bb09749a1cc6c2ffc"
+    },
+    {
+      "path": "public/employee-discount-ui.mjs",
+      "sha256": "bd361576c4d021daf4c07e1089d3ee2d5b60007862783723ebe4ee43a8c894de"
+    },
+    {
+      "path": "public/employees-ui.mjs",
+      "sha256": "d1abcd5fa8a28a24179a7aa4b9755311a4d32e675427a49d1ce3af9441ff3c95"
+    },
+    {
+      "path": "public/excel-files.mjs",
+      "sha256": "a7738308b77ce68604ce6e88f4db728b80ad4b7da749f52ace28d94c187637e6"
+    },
+    {
+      "path": "public/financial-cycles-ui.mjs",
+      "sha256": "535c3039decf358de11b170b42c5b3fc36ee84d43613a7fc482157156034b126"
+    },
+    {
+      "path": "public/financial-reports-ui.mjs",
+      "sha256": "551f4fdabb88ecaa44b956f5325954675a313f87ca9d6d6b8c242b497ea93127"
+    },
+    {
+      "path": "public/financial-statements-ui.mjs",
+      "sha256": "560cfa70a4f9dfd82c8dee07e030c50699fe6c6c28beedd11bc4f241ce291514"
+    },
+    {
+      "path": "public/fiscal-year-ui.mjs",
+      "sha256": "e6fe77e89accfc7d2525f58824345e509cf2f0b79fddf5327bba54b7085b2384"
+    },
+    {
+      "path": "public/fixed-assets-ui.mjs",
+      "sha256": "8b31f06b97a0ece7b14a643b9202082e88df997360be72eeb737b4b2e1ca4a3f"
+    },
+    {
+      "path": "public/foreign-supplier-payment-ui.mjs",
+      "sha256": "be0b9ef86b92d83ff5f98dd4858b9dd0db375bf392b6daab4c6a4dd332ce650d"
+    },
+    {
+      "path": "public/foreign-treasury-ui.mjs",
+      "sha256": "18304479b94e88a03ec004379b1053d0746aed0dc7b960e9e25971dca1d0cf81"
+    },
+    {
+      "path": "public/general-journals-ui.mjs",
+      "sha256": "e37f1ba1ace30bb4c6ae099df0cee98fe21cdbaa48555be7940be98f6de3c060"
+    },
+    {
+      "path": "public/index.html",
+      "sha256": "f69d528d2ec3ee56df0e9a6f4e09f9d56c63a81a88791f4fb7784c53059a7104"
+    },
+    {
+      "path": "public/journal-adjustments-ui.mjs",
+      "sha256": "c65afb4412d53555fddf53d473cbb702caef34c8022e3cbdcaa0fd631455c7b4"
+    },
+    {
+      "path": "public/journal-register-ui.mjs",
+      "sha256": "e579e79fac84fbcb8d49abdd4c81937bb19c2c045d3fe174d8bdfc9aea2876c0"
+    },
+    {
+      "path": "public/landed-cost.mjs",
+      "sha256": "7ac0ffda947b98c507aa8a96dc0caea196a6b24f6fe72696180f7aa545eecdd3"
+    },
+    {
+      "path": "public/landed-editor.mjs",
+      "sha256": "e1a2e69264f5ba31798a03d896536df9d9e6d428ef58e815d6c7022319838a0f"
+    },
+    {
+      "path": "public/manufacturing-ui.mjs",
+      "sha256": "bb903ca113b1357d458e00c15c1847814ca0922dbde6a7896a7e073711f84518"
+    },
+    {
+      "path": "public/movement-filter.mjs",
+      "sha256": "7e405b49cbc5431b49fb421b6a29077c731bc301ca11cbaba3311a2c92f76a91"
+    },
+    {
+      "path": "public/notifications.mjs",
+      "sha256": "68197cd9d04f3d15082eb4d991901b60721aafcc301e11a4dabf47e67dacf5b2"
+    },
+    {
+      "path": "public/opening-party-csv.mjs",
+      "sha256": "3aaa751e2c03600ca81eef6e0cdab0ca77309f5b4a0024c244f480b50a6bbfe4"
+    },
+    {
+      "path": "public/operations.mjs",
+      "sha256": "a33d6ac8d5af3655f1da7ae37d910b86e2e382ca0b49ac7751532ad5b8a51768"
+    },
+    {
+      "path": "public/pricing-ui.mjs",
+      "sha256": "cdf8c2bd1af3ea8205303fea57d6ba345437201590fe93e4d326c8296310a40f"
+    },
+    {
+      "path": "public/procurement-ui.mjs",
+      "sha256": "880d90fe9fcca0692d282a554456364641611fedf60b58f1ef483be655b5148a"
+    },
+    {
+      "path": "public/product-barcodes-ui.mjs",
+      "sha256": "3735af94601f9e8d4c1cd111e46f292f05dc66bc62cd3cf6e186d73b05e4740b"
+    },
+    {
+      "path": "public/product-categories-ui.mjs",
+      "sha256": "294a263f813faf8d294b5567d1b8e5cdcda0692a940b568b3136372b38f2b537"
+    },
+    {
+      "path": "public/product-import-csv.mjs",
+      "sha256": "2ae66c47025fa3919ef0ad219a86939969c50a7aa12e63d0939a2ac4da5d2531"
+    },
+    {
+      "path": "public/professional-themes.css",
+      "sha256": "33825109a6d610fa632553bac76d4857737bb98b263b65e817513dea1aa16d88"
+    },
+    {
+      "path": "public/professional-themes.mjs",
+      "sha256": "4eb4a69a063ec8b486f604449d163f65cdce29706c782a8391c82e91616584ba"
+    },
+    {
+      "path": "public/purchase-advanced-ui.mjs",
+      "sha256": "906677b958c8b0c1aa9cde34b3219fc6ef50d68ed65b656364c3ec73f435448e"
+    },
+    {
+      "path": "public/purchase-attachments-ui.mjs",
+      "sha256": "25fd50b43334aea5a169e33186602e52632965f3d3e8877779e1972fa0ea9b07"
+    },
+    {
+      "path": "public/purchase-cost-adjustments-ui.mjs",
+      "sha256": "9507c461552d5fc273379e92e9baa6b45a4497087896c679fac5156e2c4b9b58"
+    },
+    {
+      "path": "public/purchase-cost-ui.mjs",
+      "sha256": "4c23d0696a01c38824af2525790d1434149bafa8e390b443b73ee295d01132e7"
+    },
+    {
+      "path": "public/purchase-discounts.mjs",
+      "sha256": "fb1d6f9ad9b619327f8ec1693549e699101320bda090bc483460b408a0d3376e"
+    },
+    {
+      "path": "public/purchase-foreign-returns-ui.mjs",
+      "sha256": "04ae6227ff05462ebf60ed0b214fef66e12605f33034be849d899297a7bc8f19"
+    },
+    {
+      "path": "public/purchase-process-ui.mjs",
+      "sha256": "75f5cf63ac29f24b70ec4b3ea9849e4de67b0db96eb63601777536a80626797e"
+    },
+    {
+      "path": "public/receipt-costs-ui.mjs",
+      "sha256": "daed32ceaa6e47d8f4536bced50b6b93faea99597fa5a11419d4303bee225d42"
+    },
+    {
+      "path": "public/reconciliation-csv.mjs",
+      "sha256": "ebe1297386322b267b1fe14d525fcc74f12ed6987e58f8af68eb4ed549d4b097"
+    },
+    {
+      "path": "public/report-center-ui.mjs",
+      "sha256": "8999438eebbdecf945c4ceef058e7c5747ee8a8078572ed93ffbc5e9a7fdfb9a"
+    },
+    {
+      "path": "public/sales-invoice-approval.mjs",
+      "sha256": "f63e9e8ed0aedc897b1e78a78311bd1f11938a036ae1a936d687ce847f81a441"
+    },
+    {
+      "path": "public/sales-orders-ui.mjs",
+      "sha256": "9ded002d0b46c32a5ca2bbc488c967ef63388609f9a09c3dac026ab35231b9a8"
+    },
+    {
+      "path": "public/stock-cost-ui.mjs",
+      "sha256": "a682a95cee9a27be54e08141b32683ccb225e5073002d813d5f17cb750e981a8"
+    },
+    {
+      "path": "public/studio-theme.css",
+      "sha256": "cab8be95562d5d00b2dd57e9b96d6b13b9167085a1f14e90ef460eed7ad3e850"
+    },
+    {
+      "path": "public/style.css",
+      "sha256": "ddcbe923ba32a2e9d57ea2af252c097ec68346996b49a0fd10bdbc00374d585a"
+    },
+    {
+      "path": "public/table-export.mjs",
+      "sha256": "a2b37a1ba9dc3c7f9c645b66b9867c24e6a2dc0e548940bf715718d00b4ca4bb"
+    },
+    {
+      "path": "public/task-navigation.mjs",
+      "sha256": "ae5f290da530776a9b4efe525ec272c4ba557f692d35cfd901c8d3e48f03125d"
+    },
+    {
+      "path": "public/theme-colors.mjs",
+      "sha256": "f8970117d2608190121d7c338bfc7d7df696c97a596d81c8f3ed54ec38f4b39f"
+    },
+    {
+      "path": "public/vendor/exceljs-LICENSE.txt",
+      "sha256": "2ed526b7e7c7681dc2347995b5036ddf73dc27d0539cdea59b6d4a72b63a57a0"
+    },
+    {
+      "path": "public/vendor/exceljs.min.js",
+      "sha256": "7e49da68588e250dbb8bba190d2caa8ab3787cc0284bda1d8b2f805c4df742c9"
+    },
+    {
+      "path": "public/vendor/JsBarcode-LICENSE.txt",
+      "sha256": "e34674e4ef4ed987f7a21a3040a1bdce83f08cc07eedfacbba1ffe53b0633734"
+    },
+    {
+      "path": "public/vendor/JsBarcode.all.min.js",
+      "sha256": "e11355f2e9f644d1486d5778d27f96d2bbac41a68e31c966596db3a0ba722b1d"
+    },
+    {
+      "path": "seed/empty-company.sqlite",
+      "sha256": "06979e8c9f66ddd43886ba8f29ed80f037d831becf6dfb49b491a899cef46730"
+    },
+    {
+      "path": "server.mjs",
+      "sha256": "1cb6ed041fa3ec4db7a99f2c6c3033b823321c78945bafddb1b83f62d0015351"
+    },
+    {
+      "path": "setup.mjs",
+      "sha256": "11b8280766d109b50c716c7a75ddde2cc468bab5a6414bc7b7fb9fb3897014aa"
+    },
+    {
+      "path": "START-WEB-WINDOWS.cmd",
+      "sha256": "5fbb08399be65e80a0b8503754700e55ae299a55438d4c113452b5a5562dc63f"
+    },
+    {
+      "path": "start-web.mjs",
+      "sha256": "7b3166972e602f2a330d4f58f9de3375cbe1d2845dd514defef51930d0f781ca"
+    },
+    {
+      "path": "اقرأني-نسخة-الويب.md",
+      "sha256": "9f8203a97d21edfefeb3f58007ea9c0f309491701980bcb15738bc67baa02ac8"
+    }
+  ]
+}

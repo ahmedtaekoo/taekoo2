@@ -1,0 +1,16 @@
+[Unit]
+Description=Verified AK ERP backup
+
+[Service]
+Type=oneshot
+User=ak-erp
+Group=ak-erp
+WorkingDirectory=/opt/ak-erp
+EnvironmentFile=/etc/ak-erp/erp.env
+ExecStart=/usr/bin/node /opt/ak-erp/backup-database.mjs
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/var/lib/ak-erp /var/backups/ak-erp

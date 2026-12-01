@@ -1,0 +1,22 @@
+[Unit]
+Description=AK ERP application
+After=network.target
+
+[Service]
+Type=simple
+User=ak-erp
+Group=ak-erp
+WorkingDirectory=/opt/ak-erp
+EnvironmentFile=/etc/ak-erp/erp.env
+ExecStart=/usr/bin/node /opt/ak-erp/server.mjs
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/var/lib/ak-erp /var/backups/ak-erp
+
+[Install]
+WantedBy=multi-user.target

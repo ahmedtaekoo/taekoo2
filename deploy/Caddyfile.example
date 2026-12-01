@@ -1,0 +1,5 @@
+# Replace erp.example.com with your real domain before starting Caddy.
+erp.example.com {
+    encode gzip zstd
+    reverse_proxy 127.0.0.1:4173
+}

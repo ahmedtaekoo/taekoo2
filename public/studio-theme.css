@@ -1,0 +1,71 @@
+/* Studio workspace. All rules are scoped so other designs and printed invoices retain their layout. */
+@media screen {
+ html[data-design=studio]{--studio-rail:#14243b;--studio-rail-hover:#233954;--studio-rail-text:#c5d2e5;--studio-rail-muted:#9db0ca;--ui-shadow:0 4px 18px #172b4d06}
+ html[data-design=studio][data-theme=light]{--ui-ink:#202f46;--ui-muted:#586b84;--ui-line:#dce4ef;--ui-surface:#fff;--ui-surface-raised:#f0f4fa}
+ html[data-design=studio][data-theme=dark]{--ui-ink:#e4edfa;--ui-muted:#a6b8d0;--ui-line:#2b3c56;--ui-surface:#111c2e;--ui-surface-raised:#1a2940;--studio-rail:#0b1525;--studio-rail-hover:#243650}
+ html[data-design=studio] body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--ui-page);color:var(--ui-ink)}
+ html[data-design=studio] .workspace-sidebar{width:252px;padding:26px 16px 18px;background:var(--studio-rail);border:0;color:var(--studio-rail-text);box-shadow:-5px 0 24px #1020380a;scrollbar-color:#506683 var(--studio-rail)}
+ html[data-design=studio] .workspace-sidebar h2{color:#f4f8ff;font-size:19px;gap:10px;margin-bottom:7px}
+ html[data-design=studio] .workspace-sidebar h2:before{background:#29496e;border:1px solid #496481;color:#e6f0ff;border-radius:10px;box-shadow:none}
+ html[data-design=studio] .workspace-sidebar>p{color:var(--studio-rail-muted);margin-bottom:24px}
+ html[data-design=studio] .workspace-sidebar .nav-search>span{color:var(--studio-rail-muted);font-size:11px}
+ html[data-design=studio] .workspace-sidebar .nav-search input{background:#ffffff09;border:1px solid #ffffff26;color:#f4f8ff;border-radius:9px;min-height:39px}
+ html[data-design=studio] .workspace-sidebar input::placeholder{color:#adbed5}
+ html[data-design=studio] .workspace-sidebar .nav-folder{border:0;border-bottom:1px solid #ffffff12;border-radius:0;padding-block:5px}
+ html[data-design=studio] .workspace-sidebar .nav-folder>summary{color:#d8e4f5;font-weight:600;padding:12px 10px;font-size:13px;min-height:42px}
+ html[data-design=studio] .workspace-sidebar .nav-folder[open]{background:transparent}
+ html[data-design=studio] .workspace-sidebar .nav-folder-items{border-color:#ffffff22;margin-inline:10px 0;padding-inline-start:8px}
+ html[data-design=studio] .workspace-sidebar .nav-group button{color:var(--studio-rail-text);background:transparent;box-shadow:none;min-height:37px;border-radius:7px;padding:8px 10px;font-size:12px;border:1px solid transparent}
+ html[data-design=studio] .workspace-sidebar .nav-group button:hover{background:var(--studio-rail-hover);color:#fff;filter:none}
+ html[data-design=studio] .workspace-sidebar .nav-group button.active{background:var(--ui-indigo);color:var(--ui-action-text);border-color:#ffffff20;font-weight:650;box-shadow:none}
+ html[data-design=studio] .workspace-sidebar .nav-group button.active i{background:currentColor}
+ html[data-design=studio] .workspace-sidebar .nav-standalone{margin-block:6px}
+ html[data-design=studio] .workspace-sidebar .mobile-navigation>summary{background:var(--studio-rail-hover);color:#f4f8ff;border-color:#ffffff25}
+ html[data-design=studio] .workspace-sidebar :is(button,input,summary):focus-visible{outline-color:#9bbcff}
+ html[data-design=studio] a{color:var(--studio-accent-ink)}
+ html[data-design=studio] .workspace-main{margin-right:252px;padding:26px 30px;max-width:1800px}
+ html[data-design=studio] .workspace-main>header{margin:-26px -30px 24px;padding:18px 30px;background:var(--ui-surface);border-bottom:1px solid var(--ui-line);backdrop-filter:none;box-shadow:0 2px 10px #14243b04}
+ html[data-design=studio] .workspace-main>header h1{font-size:22px;line-height:1.5;font-weight:700;color:var(--ui-ink)}
+ html[data-design=studio] .workspace-main>header .muted{color:var(--ui-muted);font-size:11px}
+ html[data-design=studio] .card,html[data-design=studio] dialog,html[data-design=studio] .login{background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:15px;box-shadow:var(--ui-shadow);color:var(--ui-ink)}
+ html[data-design=studio] .card h2{font-size:20px;line-height:1.6;letter-spacing:0}
+ html[data-design=studio] .card h3{font-size:16px;line-height:1.6;color:var(--ui-ink)}
+ html[data-design=studio] button{background:var(--ui-indigo);color:var(--ui-action-text);box-shadow:none;border-radius:8px}
+ html[data-design=studio] button:hover{filter:brightness(.96)}
+ html[data-design=studio] button.secondary{background:var(--ui-surface);border:1px solid var(--ui-line);color:var(--studio-accent-ink);box-shadow:none}
+ html[data-design=studio] button:is(.report-choice,.theme-design-card,.product,.sale-product,.report-sort,.password-eye),html[data-design=studio] .workspace-shortcuts button,html[data-design=studio] button[data-category],html[data-design=studio] button[data-period],html[data-design=studio] .section-tabs button,html[data-design=studio] .procurement-stage-nav button{background:var(--ui-surface);color:var(--ui-ink);border:1px solid var(--ui-line);box-shadow:none}
+ html[data-design=studio] button:is(.report-choice,.theme-design-card,.product,.sale-product):hover{background:var(--ui-surface-raised);border-color:var(--studio-accent-ink);filter:none}
+ html[data-design=studio] button[data-category].active,html[data-design=studio] button[data-period].active,html[data-design=studio] .section-tabs button.active,html[data-design=studio] .procurement-stage-nav button.active{background:var(--ui-indigo);color:var(--ui-action-text);border-color:var(--ui-indigo)}
+ html[data-design=studio] .report-choice small,html[data-design=studio] .report-choice span{color:var(--ui-muted);opacity:1}
+ html[data-design=studio] .workspace-shortcuts{gap:8px;margin-bottom:16px}
+ html[data-design=studio] .workspace-shortcuts button{border-radius:8px;min-height:37px}
+ html[data-design=studio] .workspace-shortcuts button span{color:var(--studio-accent-ink)}
+ html[data-design=studio] .workspace-info{background:transparent;border:1px dashed var(--ui-line);box-shadow:none;color:var(--ui-muted);border-radius:9px}
+ html[data-design=studio] input,html[data-design=studio] select,html[data-design=studio] textarea{background:var(--ui-surface);color:var(--ui-ink);border-color:var(--ui-line);border-radius:8px;box-shadow:none;accent-color:var(--ui-indigo)}
+ html[data-design=studio] input[readonly]{background:var(--ui-surface-raised);color:var(--ui-muted)}
+ html[data-design=studio] :is(input,select,textarea,button,summary,a):focus-visible{outline:3px solid var(--studio-accent-ink);outline-offset:3px}
+ html[data-design=studio] th{background:var(--ui-surface-raised);font-size:12px;font-weight:650;color:var(--ui-muted);padding-block:13px;border-bottom:1px solid var(--ui-line)}
+ html[data-design=studio] td{border-color:var(--ui-line);color:var(--ui-ink)}
+ html[data-design=studio] tbody tr:nth-child(even)>td{background:color-mix(in srgb,var(--ui-surface-raised) 40%,var(--ui-surface))}
+ html[data-design=studio] tbody tr:hover>td{background:var(--ui-surface-raised)}
+ html[data-design=studio] .badge,html[data-design=studio] main>header .badge{background:var(--ui-surface-raised);color:var(--studio-accent-ink);border:1px solid var(--ui-line);border-radius:7px}
+ html[data-design=studio] .notice{border-color:var(--ui-line);background:var(--ui-surface-raised);color:var(--ui-ink);border-radius:10px}
+ html[data-design=studio] .overview{--overview-radius:15px}
+ html[data-design=studio] .overview-hero{background:linear-gradient(110deg,color-mix(in srgb,var(--ui-indigo) 8%,var(--ui-surface)),var(--ui-surface) 70%);border:1px solid var(--ui-line);border-inline-start:4px solid var(--ui-indigo);padding:24px 27px;box-shadow:none}
+ html[data-design=studio] .overview-hero h2{font-size:27px;line-height:1.6}
+ html[data-design=studio] .overview-hero h2>span{color:var(--studio-accent-ink)}
+ html[data-design=studio] .overview-metric{border-radius:14px;border-color:var(--ui-line);background:var(--ui-surface);box-shadow:none;padding:20px}
+ html[data-design=studio] .overview-metric-icon{background:var(--ui-surface-raised);color:var(--studio-accent-ink);border-radius:9px}
+ html[data-design=studio] .overview-panel-heading h3{font-size:16px}
+ html[data-design=studio] .overview-review b{background:var(--ui-indigo);color:var(--ui-action-text)}
+ html[data-design=studio] .permission-group{border-radius:10px;background:var(--ui-surface);border-color:var(--ui-line)}
+ html[data-design=studio] .permission-group summary{background:var(--ui-surface-raised);color:var(--ui-ink)}
+ html[data-design=studio] .permission-option{background:transparent;color:var(--ui-ink)}
+ html[data-design=studio] .theme-design-card[aria-pressed=true]{border-color:var(--studio-accent-ink);box-shadow:0 0 0 2px color-mix(in srgb,var(--studio-accent-ink) 18%,transparent)}
+ html[data-design=studio] .remove{background:#fce8e8;color:#9f2525;border-color:#efcaca}
+ html[data-design=studio][data-theme=dark] .remove{background:#42252f;color:#ffc5cb;border-color:#784354}
+ html[data-design=studio] dialog::backdrop{background:#09172b88;backdrop-filter:blur(3px)}
+ @media(max-width:1000px){html[data-design=studio] .workspace-sidebar{position:static;width:auto;padding:16px 20px;box-shadow:none}html[data-design=studio] .workspace-sidebar>p{margin-bottom:10px}html[data-design=studio] .workspace-main{margin:0;padding:20px}html[data-design=studio] .workspace-main>header{margin:-20px -20px 20px;padding:15px 20px}html[data-design=studio] .workspace-sidebar .nav-folder-items{border:0}html[data-design=studio] .workspace-sidebar .nav-group button{min-height:40px}}
+ @media(max-width:650px){html[data-design=studio] .workspace-main{padding:14px}html[data-design=studio] .workspace-main>header{margin:-14px -14px 16px;padding:13px 14px}html[data-design=studio] .workspace-main>header h1{font-size:18px}html[data-design=studio] .overview-hero{padding:18px}html[data-design=studio] .overview-hero h2{font-size:22px}html[data-design=studio] .overview-metric{padding:15px}html[data-design=studio] .workspace-sidebar{padding:14px}html[data-design=studio] .workspace-shortcuts button{padding:6px 10px}}
+ @media(prefers-reduced-motion:reduce){html[data-design=studio] *,html[data-design=studio] *:before,html[data-design=studio] *:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+}
